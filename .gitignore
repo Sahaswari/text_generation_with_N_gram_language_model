@@ -1,5 +1,4 @@
 .stack-work/
-.vscode/
 ngram-generator.cabal
 *.exe
 *.exe.manifest
@@ -8,3 +7,5 @@ ngram-generator.cabal
 *.prof
 *.dyn_o
 *.dyn_hi
+config.bat
+node_modules
