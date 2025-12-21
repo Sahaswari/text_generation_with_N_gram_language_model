@@ -1,0 +1,11 @@
+.stack-work/
+ngram-generator.cabal
+*.exe
+*.exe.manifest
+*.hi
+*.o
+*.prof
+*.dyn_o
+*.dyn_hi
+config.bat
+node_modules
